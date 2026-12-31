@@ -1,0 +1,13 @@
+GitHub distribution terms
+
+Workflow Template Studio permits recipients to download, use and modify
+these starter workbooks for personal work or within one organization.
+Recipients may share the repository link and completed reports with authorized
+stakeholders. Resale or redistribution of the template files outside the
+repository is not permitted without the owner's written permission, subject to
+applicable law and the platform's terms.
+
+The templates are administrative aids provided without a guarantee of
+accuracy or suitability. Users must validate inputs and calculations.
+
+The existing Gumroad customer license is not changed by these GitHub distribution terms.
